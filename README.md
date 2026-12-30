@@ -9,6 +9,10 @@ A static site: it runs on any web host, with no build step.
 - The 3D opening needs a web server. Opened straight from a folder, or with reduced motion turned on, the page shows a still image instead.
 - `img/bag-*` are the bag fronts, `img/shelf-*` the rendered bags, `img/farm-*` the landscapes.
 
+## Colour proposals
+
+`azul/` and `verde/` are the same page in blue and green, for choosing a colour. They share the main site's files and are hidden from search engines. Delete them once a colour is chosen.
+
 ## Still to add
 
 - Light and dark roast products in Square. Until then, their Buy buttons open the packaged coffee page.

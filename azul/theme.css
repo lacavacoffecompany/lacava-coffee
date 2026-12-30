@@ -1,0 +1,14 @@
+/* Colour proposal: blue. Loads after styles.css; the bags stay the same. */
+:root{--ink:#081d38;--roast:#061631;--label:#fff8e8;--amber:#7fd3ea;--orange:#2b9be0;--leaf:#0a4a8a;--sun:#ffc629}
+.go{background:var(--sun);color:var(--ink)}
+[data-mood=light] .go,.light .go{background:var(--red);color:#fff}
+[data-mood=medium],.medium,.export{color:#081d38}
+.shelf .dark{background:#0c2a5c}
+.last{background:#0c2a5c}
+.last li a{text-decoration-color:var(--sun)}
+@media (hover:hover) and (pointer:fine){.go:hover{background:#ffd658}[data-mood=light] .go:hover,.light .go:hover{background:#b80f20}.ghost:hover{background:#ffffff26}}
+.shade{background:linear-gradient(90deg,#2b9be0 0,#2b9be0f5 30%,#2b9be000 52%)}.shade::before{background:linear-gradient(90deg,#7fd3ea 0,#7fd3eaf5 30%,#7fd3ea00 52%)}.shade::after{background:linear-gradient(90deg,#0c2a5c 0,#0c2a5cf5 30%,#0c2a5c00 52%)}
+@media (max-width:760px),(max-aspect-ratio:19/20){.shade{background:linear-gradient(0deg,#2b9be0 0,#2b9be0f5 31%,#2b9be000 41%)}.shade::before{background:linear-gradient(0deg,#7fd3ea 0,#7fd3eaf5 31%,#7fd3ea00 41%)}.shade::after{background:linear-gradient(0deg,#0c2a5c 0,#0c2a5cf5 31%,#0c2a5c00 41%)}.film:has(.first.on) .shade{background:linear-gradient(0deg,#2b9be0 0,#2b9be0f5 38%,#2b9be000 48%)}}
+/* Keeps the menu readable where the sun passes behind it */
+@media (max-width:760px),(max-aspect-ratio:19/20){.film nav::before{content:"";position:absolute;z-index:-1;inset:-1.25rem calc(var(--side)*-1) -2.5rem;pointer-events:none}
+[data-mood=dark] nav::before{background:linear-gradient(#0c2a5c 45%,#0c2a5c00)}}
